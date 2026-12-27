@@ -5,12 +5,12 @@ description: Застосовувати для створення початко
 
 # Skill: project-scaffold
 
-## Вхідні параметри
+## Вхід
 
 - `language=Python`
 - `project_name=hello`
 
-## Очікуваний вихід
+## Вихід
 
 При виконанні skill агент має:
 
